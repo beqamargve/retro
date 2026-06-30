@@ -1,0 +1,8 @@
+{
+  "name": "RetroCars",
+  "description": "Premium retro car rental platform supporting wedding tours, photoshoots, and custom excursions with automated booking and multi-language support (Georgian, English, Russian).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
